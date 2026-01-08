@@ -1,0 +1,23 @@
+# Environment variables (contains secrets)
+.env
+
+# Device output files
+*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+
+# Virtual environment
+venv/
+.venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
